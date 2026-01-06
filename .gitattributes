@@ -1,1 +1,2 @@
+*.ntop filter=lfs diff=lfs merge=lfs -text
 Iteration_Template.ntop filter=lfs diff=lfs merge=lfs -text
