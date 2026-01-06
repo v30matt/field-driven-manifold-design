@@ -1,0 +1,9 @@
+/file/set-tui-version "24.2"
+/file/read-case "/cluster/home/user/path-to-case/project_name.cas.h5"
+
+/solve/initialize/hyb-initialization
+
+/solve/iterate 1000
+
+/file/write-case-data "/cluster/home/user/path-to-case/project_name_solved.cas.h5"
+/exit yes
